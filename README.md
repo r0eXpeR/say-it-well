@@ -92,7 +92,7 @@ Fork 后想部署自己的版本：
 
 - 代码采用 [MIT](LICENSE)。
 - 词条、场景等原创文字采用 [CC BY 4.0](LICENSE-CONTENT.md)。
-- 短片由抖音 **@导演王木林** 创作，经授权在本项目中使用，**不在上述许可范围内**，转载或另作他用请联系作者。
+- 短片由抖音 **@导演王木林** 创作，**不在上述许可范围内**，转载或另作他用请联系作者。
 - 字体 [Ma Shan Zheng](https://github.com/googlefonts/mashanzheng) 采用 OFL 1.1，图标来自 [Phosphor Icons](https://phosphoricons.com/)（MIT）。
 
 词条所附报道用于核对用例，不代表梗的最早出处。
