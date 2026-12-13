@@ -1,0 +1,26 @@
+name: 纠正词条
+description: 释义、例句、别名或来源有误
+title: "[纠错] "
+labels: ["词条纠错"]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: 哪个词条
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 哪里不对
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 建议怎么改（选填）
+  - type: input
+    id: source
+    attributes:
+      label: 参考链接（选填）
+      placeholder: https://

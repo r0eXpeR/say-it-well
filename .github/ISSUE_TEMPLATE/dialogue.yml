@@ -1,0 +1,27 @@
+name: 分享对话案例
+description: 分享一段值得推敲的对话，帮助完善场景指南
+title: "[对话案例] "
+labels: ["对话案例"]
+body:
+  - type: markdown
+    attributes:
+      value: 请先征得相关人员同意，并去掉姓名、学校和联系方式。提交后所有人都能看到。
+  - type: textarea
+    id: scene
+    attributes:
+      label: 对话场景
+    validations:
+      required: true
+  - type: textarea
+    id: original
+    attributes:
+      label: 脱口而出的话
+    validations:
+      required: true
+  - type: textarea
+    id: rewrite
+    attributes:
+      label: 换个说法
+      description: 写下你的说法和理由
+    validations:
+      required: true

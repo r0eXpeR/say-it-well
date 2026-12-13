@@ -1,0 +1,53 @@
+name: 提交新热梗
+description: 推荐一个词典里还没有的网络热梗
+title: "[新热梗] "
+labels: ["新热梗"]
+body:
+  - type: markdown
+    attributes:
+      value: 提交前请先在[表达词典](https://r0exper.github.io/say-it-well/#dictionary)搜一下。不确定的选填项可以空着。请不要写真实姓名、学校等个人信息。
+  - type: input
+    id: term
+    attributes:
+      label: 热梗原话
+      placeholder: 例：那咋了
+    validations:
+      required: true
+  - type: textarea
+    id: scene
+    attributes:
+      label: 出现的场景
+      description: 谁在什么情况下说的，对方有什么反应
+    validations:
+      required: true
+  - type: textarea
+    id: say
+    attributes:
+      label: 换个说法
+      description: 想表达同样的意思，你会怎么说
+    validations:
+      required: true
+  - type: textarea
+    id: meaning
+    attributes:
+      label: 它是什么意思（选填）
+  - type: input
+    id: aliases
+    attributes:
+      label: 别名或其他写法（选填）
+      placeholder: 例：那咋啦、那又咋了
+  - type: dropdown
+    id: type
+    attributes:
+      label: 常见用法（选填）
+      options: [起哄嘲讽, 玩笑夸赞, 回怼敷衍, 情绪吐槽, 不确定]
+  - type: textarea
+    id: reply
+    attributes:
+      label: 听到这句，可以怎样接（选填）
+  - type: input
+    id: source
+    attributes:
+      label: 来源链接（选填）
+      description: 能说明用法的公开报道或文章
+      placeholder: https://

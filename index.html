@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>好好说话｜网络热梗表达词典与沟通指南</title>
+  <meta name="description" content="好好说话是一个中文表达教育公益项目。结合短片和校园用例读懂网络热梗，和孩子一起练习更具体、更有温度的表达。">
+  <meta name="theme-color" content="#fffcf4">
+  <meta property="og:title" content="好好说话｜让好好说话，成为一种习惯。">
+  <meta property="og:description" content="从一句日常对话开始，和孩子一起练习更有温度的中文表达。">
+  <meta property="og:image" content="https://r0exper.github.io/say-it-well/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://r0exper.github.io/say-it-well/">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://r0exper.github.io/say-it-well/">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="/mark.svg">
+  <link rel="preload" href="/brush.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="/src/style.css">
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳至主要内容</a>
+<header>
+  <div class="wrap bar">
+    <a href="#home" class="brand" aria-label="好好说话首页"><img src="/mark.svg" width="52" height="48" alt="">好好说话</a>
+    <nav aria-label="主导航" id="navigation">
+      <a href="#home" aria-current="location">首页</a>
+      <a href="#dictionary">表达词典</a>
+      <a href="#guide">场景指南</a>
+      <a href="#about">关于项目</a>
+    </nav>
+    <button class="join pill" data-open="contribute"><i data-icon="heart"></i>参与共建</button>
+    <button class="menu" aria-label="展开菜单" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button>
+  </div>
+</header>
+<noscript><p class="wrap">表达词典需要 JavaScript 才能显示。也可以<a class="text-link" href="https://github.com/r0eXpeR/say-it-well/blob/main/data/memes.json">在 GitHub 上查看全部词条</a>。</p></noscript>
+<main id="main">
+  <section id="home" aria-labelledby="hero-title" class="wrap">
+    <div class="hero">
+      <div class="intro">
+        <div class="eyebrow">
+          <svg width="27" height="26" viewBox="0 0 32 29" fill="none" aria-hidden="true">
+            <path d="M16 25Q15 15 9 13M16 25Q17 13 24 7" stroke="#407643" stroke-width="2" stroke-linecap="round"/>
+            <path d="M16 18C14 9 18 4 30 2c0 8-4 15-14 16" fill="#5a9a55"/><path d="M14 20C7 21 3 17 1 10c9-1 13 3 13 10" fill="#99b94e"/>
+          </svg>中文语言文明与表达教育公益项目
+        </div>
+        <h1 id="hero-title">让<span>好好说话<svg viewBox="0 0 326 22" preserveAspectRatio="none" aria-hidden="true"><path d="M3 16Q79 -2 185 4Q274 5 323 14L307 15 318 19C221 10 105 13 12 21l5-4Z" fill="#ffce58"/><path d="M15 13Q196 -7 310 11" stroke="#f9bf3b" stroke-width="2" fill="none"/></svg></span>，<br>成为一种习惯。</h1>
+        <p>从一句网络热梗，到一次真诚的对话。<br>和孩子一起，学会更准确、更有温度地表达。</p>
+        <div class="actions">
+          <a class="pill primary" href="#dictionary"><i data-icon="book"></i>探索表达词典</a>
+          <button class="watch" data-open="film"><i data-icon="play"></i>观看短片 <span>03:52</span></button>
+        </div>
+      </div>
+      <img class="art" src="/conversation.webp" width="1536" height="1024" alt="公园的长椅上，男孩兴高采烈地讲着故事，爷爷微笑着倾听，一只白兔坐在脚边。" fetchpriority="high">
+    </div>
+    <article class="daily" aria-labelledby="daily-title">
+      <h2 id="daily-title"><img src="/sun.svg" alt="" width="72" height="66">每日一句</h2>
+      <div class="pair" aria-live="polite">
+        <button id="daily-term" aria-haspopup="dialog"><span class="label">网络热梗</span><span id="before"></span></button>
+        <svg class="arrow" width="95" height="48" viewBox="0 0 105 48" fill="none" stroke="#60976b" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 18Q28 52 94 15" stroke-dasharray="6 8"/><path d="M76 12q12 1 23 0L89 30"/>
+        </svg>
+        <div class="better"><span class="label">换个说法</span><p id="after"></p></div>
+      </div>
+      <button class="next" id="next"><i data-icon="refresh"></i>换一句</button>
+    </article>
+  </section>
+
+  <section id="dictionary" class="wrap block">
+    <div class="section-heading">
+      <div><h2>表达词典</h2><p><span id="dictionary-count"></span>，点开看释义和对话示例。</p></div>
+      <label class="search"><i data-icon="search"></i><input id="query" type="search" maxlength="80" enterkeyhint="search" placeholder="搜梗名、别名或意思" aria-label="搜索表达词典"></label>
+    </div>
+    <div class="filters" aria-label="按来源或用法筛选" role="group"></div>
+    <div class="entries"></div>
+    <div class="empty" hidden>没找到这个梗，试试只搜其中几个字。<br><button id="clear-search" class="text-link">清空搜索和筛选</button>　<button id="suggest" class="text-link">提交这个热梗</button></div>
+    <div class="pager">
+      <button id="prev-page" class="pill secondary">上一页</button>
+      <div class="pagination"><select id="pick-page" aria-label="跳至指定页"></select><span id="page-status" role="status"></span></div>
+      <button id="next-page" class="pill secondary">下一页</button>
+    </div>
+  </section>
+
+  <section id="guide" class="block green">
+    <div class="wrap guide-layout">
+      <div>
+        <h2>场景指南</h2>
+        <p>选一个熟悉的时刻，试着把对话接下去。</p>
+        <div class="scenes" role="group" aria-label="选择场景"></div>
+      </div>
+      <article id="lesson" aria-live="polite"></article>
+    </div>
+  </section>
+
+  <section id="about" class="wrap block">
+    <div class="story">
+      <div>
+        <h2>项目缘起</h2>
+        <p>短片里，男孩向爷爷解释，自己要是听不懂那些梗，就没法和同学玩到一起。大人听到一句刺耳的话，孩子想的却是怎么交到朋友。</p>
+        <p>这段对话启发了「好好说话」。我们希望把家里、教室里、评论区里那些容易说僵的对话收集起来，让孩子和大人都能找到下一句。</p>
+        <button class="watch" data-open="film"><i data-icon="play"></i>观看项目缘起短片</button>
+        <p class="story-credit">视频来源于 抖音 @导演王木林</p>
+      </div>
+      <div class="motto" aria-label="让语言有温度，让表达有教养。">
+        <span>让</span><span>语言</span><span>有</span><span>温度，</span><br><span>让</span><span>表达</span><span>有</span><span>教养。</span>
+      </div>
+    </div>
+    <div class="faq">
+      <h2>常见问题</h2>
+      <div>
+        <details><summary>网络热梗都不能用吗？</summary><p>朋友间都能听懂、都觉得有趣的梗，可以让人更亲近。留意对方的反应。如果笑声只来自旁观者，被开玩笑的那个人已经沉默了，就该停下来问问他的感受。</p></details>
+        <details><summary>孩子满口热梗，家长可以怎么接话？</summary><p>先问「你们一般什么时候说这句话？」听完孩子的解释，再讲讲自己的感受。也可以一起试试，不用这个梗，刚才那件事还能怎么讲？</p></details>
+        <details><summary>怎样拒绝别人，又不委屈自己？</summary><p>先明确说出自己的决定，再根据意愿补充理由。比如「这次我不参加了，谢谢你想到我」。对方继续劝时，可以直接说「我已经决定了」。</p></details>
+        <details><summary>词典里的话可以按自己的习惯改吗？</summary><p>当然可以。把称呼、语气和细节换成你平时会用的，读一遍，看看是否说清了自己的意思，也给对方留下了回应的空间。</p></details>
+        <details><summary>怎么找到适合当下的表达？</summary><p>在<a href="#dictionary">表达词典</a>搜梗名、常见写法或意思，比如搜「零人在意」也能找到「笑死，0 人在意」。选「短片原梗」可以回看对应片段。</p></details>
+        <details><summary>这些梗和例句是从哪儿来的？</summary><p>标有时间的词条来自项目缘起短片，可以直接回看。片外词条附有公开报道里的用例。释义结合具体语境，练习对话由本站编写，不能据此判断一个梗最早出自哪里。</p></details>
+        <details><summary>我可以提交新热梗或对话案例吗？</summary><p>可以，也欢迎提交新热梗。请隐去真实姓名和联系方式，在<button class="text-link" data-open="contribute">参与共建</button>里填好内容，再到 GitHub 确认提交。没有 GitHub 账号，可以先保存为 Markdown 文件，请有账号的朋友代为提交。</p></details>
+      </div>
+    </div>
+  </section>
+  <section class="closing">
+    <img src="/mark.svg" width="60" height="54" alt="">
+    <h2>从下一句话开始</h2>
+    <a class="pill primary" href="#dictionary"><i data-icon="book"></i>探索表达词典</a>
+  </section>
+</main>
+<footer class="wrap">
+  <a href="#home" class="brand"><img src="/mark.svg" width="40" height="36" alt="">好好说话</a>
+  <a class="footer-link" href="https://github.com/r0eXpeR/say-it-well" target="_blank" rel="noopener noreferrer">GitHub</a><button data-open="privacy">隐私说明</button><button data-open="terms">使用说明</button>
+</footer>
+
+<dialog id="film" aria-labelledby="film-heading" aria-describedby="film-credit">
+  <h2 id="film-heading">《当孩子满口网络热梗》</h2>
+  <p id="film-credit">视频来源于 抖音 <strong>@导演王木林</strong></p>
+  <video controls playsinline preload="none" src="/story.mp4" aria-label="项目缘起短片，含中文字幕"></video>
+  <p id="media-hint" role="status" hidden></p>
+  <p id="media-error" hidden>视频加载失败，请检查网络后重新打开短片，或<a href="%BASE_URL%story.mp4">直接打开视频文件</a>。</p>
+</dialog>
+<dialog id="entry" aria-labelledby="entry-heading">
+  <div class="entry-body">
+    <span class="label"></span>
+    <h2 id="entry-heading" aria-live="polite"></h2>
+    <p class="meaning"></p>
+    <p class="context"></p>
+    <div class="reference">
+      <button id="main-clip"><span></span></button>
+      <button id="extra-clip"><span></span></button>
+      <a id="source-link" target="_blank" rel="noopener noreferrer"><span></span></a>
+      <button id="copy-link" aria-live="polite"><span>复制链接</span></button>
+      <a id="fix-link" target="_blank" rel="noopener noreferrer">纠正词条</a>
+    </div>
+    <div class="alternatives">
+      <div><h3>换个说法</h3><p></p><button aria-label="复制替代表达" aria-live="polite"><span>复制</span></button></div>
+      <div><h3>听到这句，可以这样接</h3><p></p><button aria-label="复制回应" aria-live="polite"><span>复制</span></button></div>
+    </div>
+  </div>
+  <div class="entry-nav">
+    <button id="prev-term">上一条</button><span id="entry-status"></span><button id="next-term">下一条</button>
+  </div>
+</dialog>
+<dialog id="contribute" aria-labelledby="draft-heading">
+  <h2 id="draft-heading">参与共建</h2>
+  <p>提交一个新热梗，或分享一段值得推敲的对话。请去掉姓名、学校等个人信息，提交到 GitHub 的内容所有人都能看到。</p>
+  <form>
+    <fieldset>
+      <legend>想提交什么</legend>
+      <label><input type="radio" name="kind" value="meme" checked>新热梗</label>
+      <label><input type="radio" name="kind" value="dialogue">对话案例</label>
+    </fieldset>
+    <label><span id="original-label">热梗原话</span><input name="original" required maxlength="100" placeholder="写下原句"></label>
+    <label>出现的场景<input name="scene" required maxlength="60" placeholder="例：同学之间开玩笑"></label>
+    <label>换个说法<textarea name="rewrite" required maxlength="300" rows="3" placeholder="写下你的说法和理由"></textarea></label>
+    <label id="source-field">来源链接（选填）<input name="source" type="url" maxlength="300" placeholder="https://"></label>
+    <div class="form-actions">
+      <button class="pill primary" value="github">去 GitHub 提交</button>
+      <button class="pill secondary" value="save"><i data-icon="download"></i>保存为 Markdown</button>
+    </div>
+    <p role="status"></p>
+  </form>
+</dialog>
+<dialog id="privacy" aria-labelledby="privacy-heading"><h2 id="privacy-heading">隐私说明</h2><p>搜索、筛选和投稿编辑都在浏览器里完成，本站不设置跟踪 Cookie。点「去 GitHub 提交」时，填写的内容会带到 GitHub 的新页面，由你确认后公开发布。网站托管在 GitHub Pages，GitHub 会出于安全目的记录访客 IP 地址。</p></dialog>
+<dialog id="terms" aria-labelledby="terms-heading"><h2 id="terms-heading">使用说明</h2><p>这里的例句用于日常沟通练习。请结合双方关系、感受和具体场合做调整。分享自己的案例时，请先征得相关人员同意并隐去个人信息。</p><p>短片《当孩子满口网络热梗》由抖音 @导演王木林 创作，经授权在本站使用，转载请联系作者。字体采用 Ma Shan Zheng，<a href="%BASE_URL%OFL.txt">查看字体许可</a>。部分图标来自 <a href="%BASE_URL%phosphor-license.txt">Phosphor Icons</a>。</p></dialog>
+</body>
+</html>

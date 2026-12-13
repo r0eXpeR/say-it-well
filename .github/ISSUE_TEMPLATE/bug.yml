@@ -1,0 +1,15 @@
+name: 反馈问题或建议
+description: 网站显示异常、功能出错，或有改进想法
+body:
+  - type: textarea
+    id: detail
+    attributes:
+      label: 遇到了什么问题，或想改进什么
+      description: 如果是问题，请写下操作步骤，最好附上截图
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 设备和浏览器（选填）
+      placeholder: 例：iPhone 15，微信内置浏览器
